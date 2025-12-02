@@ -1,0 +1,14 @@
+const Navbar = () => {
+  return (
+    <nav>
+        <label>FavLib</label>
+        <div>
+            <p>Add book</p>
+            <p></p>
+            <p></p>
+        </div>
+    </nav>
+  )
+}
+
+export default Navbar
